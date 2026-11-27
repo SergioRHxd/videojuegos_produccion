@@ -60,4 +60,4 @@ docker build -t videojuegos-prod .  # solo construir la imagen
 ![Listado](capturas/listado.png)
 ![Crear juego](capturas/crear.png)
 ![Editar juego](capturas/editar.png)
-![docker compose ps](capturas/compose_ps.jng)
+![docker compose ps](capturas/compose_ps.jpg)
